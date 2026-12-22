@@ -15,8 +15,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const texts = [
         "I build data-driven solutions",
         "I research Machine Learning",
+        "I create engaging presentations",
         "I engineer Big Data Pipelines",
-        "I develop full-stack applications"
+        "I develop Full-Stack applications",
+        "I love to listen to and write music",
+        "I work with computer vision"
+
+
     ];
     let textIndex = 0;
     let charIndex = 0;
