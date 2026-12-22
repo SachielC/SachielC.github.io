@@ -530,6 +530,29 @@ section {
     filter: brightness(1.1);
 }
 
+.project-pdf {
+    width: calc(100% + 4rem);
+    margin: -2rem -2rem 1.5rem -2rem;
+    height: 250px;
+    border: none;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.05);
+    display: block;
+}
+
+.pdf-fallback {
+    padding: 2rem;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.pdf-fallback a {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
 .project-btn {
     display: inline-block;
     padding: 0.8rem 1.5rem;
